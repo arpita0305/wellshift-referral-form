@@ -1,32 +1,104 @@
-# React + TypeScript + Vite
+# Wellshift – Patient Referral Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive patient referral portal built using React and TypeScript. Wellshift provides a simple interface for healthcare partners to submit patient referral details.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit Wellshift](https://wellshift-referralform-4gk9.vercel.app/)
 
-## React Compiler
+## Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Wellshift is a healthcare referral portal designed to simplify the process of submitting patient referral information through a clean, user-friendly interface.
 
-## Expanding the Oxlint configuration
+The application focuses on usability, form validation, reusable components and responsive design.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Features
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- Patient referral form with multiple input fields.
+- Form validation for required fields and user inputs.
+- Consent checkbox before submission.
+- Character count for text input.
+- Submission loading state.
+- Success and error feedback messages.
+- Responsive layout for desktop and mobile devices.
+- Premium healthcare-inspired user interface.
+
+## Tech Stack
+
+- **Frontend:** React
+- **Language:** TypeScript
+- **Build Tool:** Vite
+- **Styling:** CSS
+- **Version Control:** Git and GitHub
+- **Deployment:** Vercel
+
+## Project Structure
+
+```text
+src/
+├── api/
+│   └── referralApi.ts
+├── components/
+│   ├── FormField.tsx
+│   ├── ReferralForm.tsx
+│   └── SuccessMessage.tsx
+├── types/
+│   └── referral.ts
+├── App.tsx
+├── App.css
+├── index.css
+└── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/arpita0305/wellshift-referral-form.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd wellshift-referral-form
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## Build
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Current Implementation Note
+
+The referral submission currently uses a mock API to simulate successful and failed submissions. It is a frontend demonstration and is not connected to a production backend or patient database.
+
+## Author
+
+Developed as a healthcare referral portal project.
+
